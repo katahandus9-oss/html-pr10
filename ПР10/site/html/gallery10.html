@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Картинна галерея — Варіант 22</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <style type="text/css">
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      font-size: 1em;
+      background-color: linen;
+      color: #171717;
+    }
+    header {
+      background-color: slateblue;
+      color: #ffffff;
+      padding: 1.2em 2em;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1em;
+    }
+    nav {
+      display: flex;
+      gap: 1em;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: #ffffff;
+      font-size: 1em;
+      text-decoration: none;
+    }
+    .section {
+      max-width: 72em;
+      margin: 2em auto;
+      padding: 0 1.2em;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 1.5em;
+      margin-bottom: 0.5em;
+    }
+    .section-desc {
+      text-align: center;
+      font-size: 1em;
+      margin-bottom: 1.5em;
+    }
+    .flex-cards {
+      display: flex;
+      justify-content: space-between;
+      gap: 1.2em;
+      flex-wrap: wrap;
+    }
+    .card {
+      flex: 1 1 14em;
+      background-color: lavender;
+      border: 2px solid royalblue;
+      padding: 1.2em;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card-thumb {
+      width: 100%;
+      height: 11em;
+      object-fit: cover;
+      display: block;
+      margin-bottom: 0.8em;
+      background-color: thistle;
+    }
+    .card p {
+      font-size: 0.95em;
+      line-height: 1.4;
+    }
+    .card a {
+      font-size: 0.95em;
+      color: midnightblue;
+    }
+    footer {
+      background-color: slategray;
+      color: #ffffff;
+      text-align: center;
+      padding: 1.2em;
+      font-size: 0.9em;
+      margin-top: 2em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <span style="font-size: 1.3em; font-weight: bold;">Галерея «Світло та Форма»</span>
+    <nav>
+      <a href="../index.html">Головна</a>
+      <a href="#exhibits">Експозиція</a>
+      <a href="#artists">Куратори</a>
+      <a href="index4.html">Приклади flex</a>
+    </nav>
+  </header>
+
+  <section id="exhibits" class="section">
+    <h2 class="section-title">ЕКСПОЗИЦІЯ ГАЛЕРЕЇ</h2>
+    <p class="section-desc">Сайт-візитка картинної галереї (варіант №22), виконаний із використанням flexbox.</p>
+    <div class="flex-cards">
+      <article class="card">
+        <div>
+          <img class="card-thumb" src="../img/mona-lisa.jpg" alt="Мона Ліза">
+          <h3>Мона Ліза</h3>
+          <p>Мона Ліза — відомий портрет роботи Леонардо да Вінчі з тонкою світлотінню та загадковою усмішкою.</p>
+        </div>
+        <a href="../index.html">Детальніше</a>
+      </article>
+      <article class="card">
+        <div>
+          <img class="card-thumb" src="../img/starry-night.jpg" alt="Зоряна ніч">
+          <h3>Зоряна ніч</h3>
+          <p>Зоряна ніч — знакова картина Вінсента ван Гога з виразними мазками та динамічним нічним небом.</p>
+        </div>
+        <a href="layout10.html">Детальніше</a>
+      </article>
+      <article class="card">
+        <div>
+          <img class="card-thumb" src="../img/girl-with-pearl.jpg" alt="Дівчина з перловою сережкою">
+          <h3>Дівчина з перловою сережкою</h3>
+          <p>Дівчина з перловою сережкою — відомий твір Яна Вермера з акцентом на світло та погляд.</p>
+        </div>
+        <a href="index4.html">Детальніше</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="artists" class="section">
+    <h2 class="section-title">КУРАТОРИ ТА ВИСТАВКИ</h2>
+    <p class="section-desc">Відкриті виставки та авторські екскурсії щотижня.</p>
+    <div class="flex-cards">
+      <article class="card">
+        <h3>Олена Коваль</h3>
+        <p>Головний куратор виставкового простору та сучасної графіки.</p>
+      </article>
+      <article class="card">
+        <h3>Марко Савченко</h3>
+        <p>Реставратор та мистецтвознавець, куратор тематичних експозицій.</p>
+      </article>
+      <article class="card">
+        <h3>Аліна Ткач</h3>
+        <p>Артменеджерка, координаторка освітніх програм і відкритих лекцій.</p>
+      </article>
+    </div>
+  </section>
+
+  <footer>
+    Автор: Khandus K | КН24, СТФК НУХТ | Варіант №22 — Сайт-візитка картинної галереї | Дата створення: <time>02-12-2026</time>
+  </footer>
+
+</body>
+</html>

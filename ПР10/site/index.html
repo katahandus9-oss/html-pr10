@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="keywords" content="Flexbox, гнучка верстка">
+  <meta name="description" content="Практична робота №10">
+  <meta name="author" content="Khandus K">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Практична робота №10 — Flexbox</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <style type="text/css">
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: lavender;
+    }
+    .wrapper {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 20px 50px;
+      border: 3px solid peru;
+      background-color: linen;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+    .box {
+      flex: 1;
+      height: 110px;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      color: #171717;
+    }
+    .c1 { background-color: hotpink; }
+    .c2 { background-color: deepskyblue; }
+    .c3 { background-color: lightgreen; }
+    .c4 { background-color: gold; }
+  </style>
+</head>
+<body>
+
+  <div class="wrapper">
+    <div class="row">
+      <div class="box c1">1</div>
+      <div class="box c2">2</div>
+      <div class="box c3">3</div>
+      <div class="box c4">4</div>
+    </div>
+    <div class="row" style="margin-bottom: 0;">
+      <div class="box c1">5</div>
+      <div class="box c2">6</div>
+      <div class="box c3">7</div>
+    </div>
+  </div>
+
+  <p style="padding: 10px 50px;">
+    <a href="html/index4.html">Завдання 2 (align-content)</a> |
+    <a href="html/layout10.html">Завдання 3 (Макет)</a> |
+    <a href="html/gallery10.html">Самостійна робота (Варіант 22 — Галерея)</a>
+  </p>
+
+  <hr>
+  <p style="text-align: center; font-size: 0.9em;">
+    Автор: Khandus K | КН24, СТФК НУХТ | Дата створення: <time>02-12-2026</time>
+  </p>
+
+</body>
+</html>
